@@ -1,0 +1,6 @@
+Function profile,Runtime example,Memory (MB),Median cold start (ms),P95 cold start (ms),Security sensitivity
+Sensor aggregation,Python/Node.js,128,85,160,Low
+File parsing,Python/Java,256,145,280,Medium
+Image processing,Python/OpenCV,512,260,430,Medium
+Transaction API,Node.js/Go,384,190,360,High
+Health-data access,Java/Go,640,320,530,High
